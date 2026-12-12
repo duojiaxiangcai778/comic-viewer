@@ -703,7 +703,7 @@ namespace ComicGlue
         /// 主程序安装目录。本体替换模式下 2345PicViewer.exe 是主程序的副本、位于别的目录，
         /// 必须共用同一份配置，否则副本读不到 original_viewer 会走到「找不到原看图器」。
         /// </summary>
-        public const string MainDir = @"E:\360zip连续看图";
+        public const string MainDir = @"F:\【AI项目】\360zip连续看图";
 
         public static string ConfigPath
         {

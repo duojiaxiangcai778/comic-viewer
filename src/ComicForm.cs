@@ -142,7 +142,7 @@ namespace ComicGlue
             @"C:\Program Files (x86)\7-Zip\7z.exe",
             @"D:\Program Files\7-Zip\7z.exe",
             @"D:\D\7-Zip\7z.exe",
-            @"E:\Program Files\7-Zip\7z.exe",
+            @"C:\Program Files\7-Zip\7z.exe",
             @"E:\工具\7-Zip\7z.exe",
         };
 

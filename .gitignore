@@ -5,3 +5,8 @@ dist/
 *.bak
 *.bak-*
 ComicViewer.backup.ini
+
+# 构建输出与运行时缓存（bin\cache 会膨胀到数百 MB）
+bin/
+backup/
+*.old
